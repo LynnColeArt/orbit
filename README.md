@@ -7,7 +7,10 @@ Model Context Protocol session over stdio and sends drawing commands to
 Underpaint Studio. Watch the packing grow in the desktop window, then
 toggle individual generations or edit the gradient in the same document.
 
-![Gold and turquoise spirals inside an Apollonian circle packing](examples/Orbit.png)
+![Underpaint Studio drawing gold and turquoise spirals as Orbit adds nine layers over MCP](examples/Orbit-live.gif)
+
+*Recorded in real time over MCP. Each new layer holds one generation of circles.*
+[View the full-resolution PNG](examples/Orbit.png)
 
 The [editable project](examples/Orbit.underpaint) contains 735 circles across
 nine raster layers above an editable gradient. The project is a ZIP archive.
